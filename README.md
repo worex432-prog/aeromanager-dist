@@ -13,10 +13,16 @@ only compiled artifacts — no source code.
 The installer resumes interrupted downloads and verifies every package with
 SHA-256.
 
+For a single executable that runs without the installer, download `AeroManager.exe`
+from the latest release. It includes the runtime (85.5 MB) and uses a separate
+local account store from the installed version. No accounts are bundled.
+
 ## Release layout
 
 | Asset | Purpose |
 |---|---|
+| `AeroManager.exe` | standalone application with bundled runtime |
+| `SHA256SUMS.txt` | SHA-256 checksums for release files |
 | `manifest.json` | version, part hashes and sizes |
 | `app.7z` | AeroManager executable |
 | `runtime.7z` | Python and Qt runtime |
